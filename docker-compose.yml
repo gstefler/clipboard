@@ -1,0 +1,10 @@
+services:
+  clipboard:
+    build: .
+    ports:
+      - "44555:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    restart: unless-stopped
+    container_name: shared-clipboard
